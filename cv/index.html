@@ -60,6 +60,20 @@ section{padding:40px 0;border-top:1px solid var(--rule)}
 .skill li{font-size:14px;line-height:1.2;border:1px solid var(--rule);border-radius:999px;padding:8px 14px;background:#fff}
 
 /* gallery */
+.sub{font-family:var(--serif);font-weight:400;font-size:clamp(16px,2.6vw,19px);line-height:1.2;margin:34px 0 14px}
+.sub:first-of-type{margin-top:0}
+.note{font-size:14px;color:var(--muted);margin:-2px 0 16px;max-width:62ch}
+.woodgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.woodgrid a{display:block;background:var(--soft);border-radius:2px;aspect-ratio:1/1;padding:5px}
+.woodgrid img{width:100%;height:100%;object-fit:contain;display:block}
+.lb{display:none}
+.lb:target{display:block}
+.lb-back{position:fixed;inset:0;background:rgba(10,10,10,.94);display:flex;align-items:center;justify-content:center;padding:18px}
+.lb figure{margin:0;max-width:min(92vw,720px)}
+.lb img{max-height:76vh;max-width:100%;width:auto;height:auto;display:block;margin:0 auto}
+.lb figcaption{color:#eee;font-size:13px;line-height:1.45;margin-top:10px;text-align:center}
+.lb figcaption b{display:block;color:#fff;font-size:14px;font-weight:600;margin-bottom:2px}
+.lb-x{position:fixed;top:16px;right:20px;color:#fff;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
 .gallery{columns:1;column-gap:18px}
 figure{break-inside:avoid;margin-bottom:18px}
 figure img{background:var(--soft);border-radius:2px}
@@ -93,6 +107,7 @@ footer a:hover{border-color:var(--ink);color:var(--ink)}
   .hero{padding:76px 0 56px}
   section{padding:56px 0}
   .gallery{columns:2}
+  .woodgrid{grid-template-columns:repeat(4,1fr);gap:10px}
   .skills{grid-template-columns:repeat(2,1fr);gap:30px 40px}
   .rows{grid-template-columns:repeat(3,1fr);gap:34px}
   .job{grid-template-columns:170px 1fr;gap:6px 26px;align-items:baseline}
@@ -102,6 +117,7 @@ footer a:hover{border-color:var(--ink);color:var(--ink)}
 }
 @media(min-width:980px){
   .gallery{columns:3}
+  .woodgrid{grid-template-columns:repeat(6,1fr);gap:12px}
   .hero .lede{max-width:52ch}
 }
 @media print{
@@ -109,6 +125,7 @@ footer a:hover{border-color:var(--ink);color:var(--ink)}
   .top{display:none}
   section{page-break-inside:avoid;padding:22px 0}
   .gallery{columns:2}
+  .lb{display:none!important}
   a{text-decoration:none}
 }
 </style>
@@ -173,7 +190,9 @@ footer a:hover{border-color:var(--ink);color:var(--ink)}
     </section>
 
     <section id="work">
-      <div class="sec"><span class="num">03</span><h2>Selected work</h2></div>
+      <div class="sec"><span class="num">03</span><h2>Work</h2></div>
+
+      <h3 class="sub">Murals and painted walls</h3>
       <div class="gallery">
         <figure><img src="../assets/facade.jpg" alt="Hotel facade covered with full-height hand-painted murals" loading="lazy" decoding="async"><figcaption><b>The Kaktus Somabay</b>Hotel facade, hand-painted</figcaption></figure>
         <figure><img src="../assets/nola.jpg" alt="Hand-painted mural inside Nola Cupcakes" loading="lazy" decoding="async"><figcaption><b>Nola Cupcakes</b>Retail mural</figcaption></figure>
@@ -183,26 +202,62 @@ footer a:hover{border-color:var(--ink);color:var(--ink)}
         <figure><img src="../assets/sculpture.jpg" alt="Painted fiberglass sculpture in front of a mural-covered building" loading="lazy" decoding="async"><figcaption><b>Fiberglass sculpture</b>Designed, made and finished</figcaption></figure>
         <figure><img src="../assets/cat.jpg" alt="Large-scale cat painted across a wall" loading="lazy" decoding="async"><figcaption><b>Cat mural</b>Large-scale wall painting</figcaption></figure>
         <figure><img src="../assets/greek.jpg" alt="Courtyard wall painted with a large colourful mural" loading="lazy" decoding="async"><figcaption><b>The Greek Campus</b>Courtyard mural</figcaption></figure>
-        <figure><img src="../assets/retro.jpg" alt="Gaming-themed graffiti wall in red, black and white" loading="lazy" decoding="async"><figcaption><b>Retro PlayStation Café</b>Gaming-themed graffiti</figcaption></figure>
+        <figure><img src="../assets/retro.jpg" alt="Gaming-themed graffiti wall in red, black and white" loading="lazy" decoding="async"><figcaption><b>Retro PlayStation Caf&eacute;</b>Gaming-themed graffiti</figcaption></figure>
       </div>
-    </section>
 
-    <section id="made">
-      <div class="sec"><span class="num">04</span><h2>Made and installed</h2></div>
+      <h3 class="sub">Installations and fit-out</h3>
       <div class="gallery">
         <figure><img src="../assets/terrace-fitout.jpg" width="960" height="1280" alt="Cafe terrace with painted walls, artificial grass floor and a floral arch" loading="lazy" decoding="async"><figcaption><b>Caf&eacute; terrace fit-out</b>Painted walls, grass floor, floral arch and hanging greenery</figcaption></figure>
-        <figure><img src="../assets/umbrella-canopy.jpg" width="867" height="1061" alt="Open umbrellas hung over a terrace under a painted structure" loading="lazy" decoding="async"><figcaption><b>Umbrella canopy</b>Hung umbrellas over a terrace, painted structure</figcaption></figure>
-        <figure><img src="../assets/props-signage.jpg" width="1280" height="960" alt="Illuminated light-bulb sign and a giant phone prop with painted crates" loading="lazy" decoding="async"><figcaption><b>Props and signage</b>Light-bulb sign, giant phone prop, painted crates</figcaption></figure>
-        <figure><img src="../assets/phone-booth.jpg" width="960" height="1280" alt="Pink telephone-box photo prop dressed with flowers" loading="lazy" decoding="async"><figcaption><b>Telephone-box photo prop</b>Built, painted and dressed with flowers</figcaption></figure>
         <figure><img src="../assets/swing-bench.jpg" width="853" height="1280" alt="Rope-hung swing bench against a wall with a painted kingfisher" loading="lazy" decoding="async"><figcaption><b>Rope-hung swing bench</b>Wood and rope, against a painted wall</figcaption></figure>
         <figure><img src="../assets/box-shelving.jpg" width="960" height="1280" alt="Stacked and painted box-frame shelving with a painted ceiling" loading="lazy" decoding="async"><figcaption><b>Box-frame shelving</b>Stacked, painted, with a painted ceiling</figcaption></figure>
         <figure><img src="../assets/graffiti-floor.jpg" width="960" height="1280" alt="Hand-drawn graffiti covering a retail floor, with lit display walls" loading="lazy" decoding="async"><figcaption><b>Hand-drawn floor</b>Painted retail floor with lit display walls</figcaption></figure>
         <figure><img src="../assets/seaside-set.jpg" width="600" height="800" alt="Painted doors and frames with a bicycle planter and signage by the sea" loading="lazy" decoding="async"><figcaption><b>Seaside set</b>Painted doors and frames, bicycle planter, signage</figcaption></figure>
       </div>
+
+      <h3 class="sub">Props and signage</h3>
+      <div class="gallery">
+        <figure><img src="../assets/props-signage.jpg" width="1280" height="960" alt="Illuminated light-bulb sign and a giant phone prop with painted crates" loading="lazy" decoding="async"><figcaption><b>Props and signage</b>Light-bulb sign, giant phone prop, painted crates</figcaption></figure>
+        <figure><img src="../assets/phone-booth.jpg" width="960" height="1280" alt="Pink telephone-box photo prop dressed with flowers" loading="lazy" decoding="async"><figcaption><b>Telephone-box photo prop</b>Built, painted and dressed with flowers</figcaption></figure>
+      </div>
+
+      <h3 class="sub">Small wooden objects</h3>
+      <p class="note">A small product line he makes in the workshop: key racks, bookends and wall pieces in painted and stained wood. Tap any piece to see it full size.</p>
+      <div class="woodgrid" id="wood-grid">
+        <a class="tile" href="#wood-1"><img src="../assets/wood-house-board.jpg" width="958" height="1280" alt="House-shaped wall key rack with a painted miniature village, a sun disc and a cut-out tree" loading="lazy" decoding="async"></a>
+        <a class="tile" href="#wood-2"><img src="../assets/wood-hamsa.jpg" width="958" height="1280" alt="Dark stained key rack with a carved hamsa hand and three painted houses as hooks" loading="lazy" decoding="async"></a>
+        <a class="tile" href="#wood-3"><img src="../assets/wood-village.jpg" width="1280" height="960" alt="Village key rack with a lighthouse, windmill, row houses and bunting" loading="lazy" decoding="async"></a>
+        <a class="tile" href="#wood-4"><img src="../assets/wood-lighthouse.jpg" width="960" height="1280" alt="Red and white striped lighthouse with two small houses on a black board" loading="lazy" decoding="async"></a>
+        <a class="tile" href="#wood-5"><img src="../assets/wood-home-beach.jpg" width="958" height="1280" alt="Row of painted beach houses on a board collaged with a compass, a bottle and postcard text" loading="lazy" decoding="async"></a>
+        <a class="tile" href="#wood-6"><img src="../assets/wood-birdhouses.jpg" width="960" height="1280" alt="Whitewashed board with four painted birdhouses and script lettering" loading="lazy" decoding="async"></a>
+        <a class="tile" href="#wood-7"><img src="../assets/wood-bookends.jpg" width="1280" height="960" alt="Pair of painted wood bookends, a lighthouse and coastal houses on planked bases" loading="lazy" decoding="async"></a>
+        <a class="tile" href="#wood-8"><img src="../assets/wood-home-shelf.jpg" width="960" height="1280" alt="Board with a row of painted houses on a shelf and HOME lettering above" loading="lazy" decoding="async"></a>
+        <a class="tile" href="#wood-9"><img src="../assets/wood-dark-houses.jpg" width="1280" height="960" alt="Two gabled houses in stained wood on a base, with hooks underneath" loading="lazy" decoding="async"></a>
+        <a class="tile" href="#wood-10"><img src="../assets/wood-stepped-rack.jpg" width="960" height="1280" alt="Small stained house on a stepped hook rack with brass hooks" loading="lazy" decoding="async"></a>
+        <a class="tile" href="#wood-11"><img src="../assets/wood-sun-houses.jpg" width="960" height="1280" alt="Row of green painted houses and a yellow sun disc on a planked backing, on a wood slice" loading="lazy" decoding="async"></a>
+        <a class="tile" href="#wood-12"><img src="../assets/wood-blue-blocks.jpg" width="960" height="1280" alt="Blue apartment blocks with a moon and hot-air balloon above and a red and white boat below" loading="lazy" decoding="async"></a>
+        <a class="tile" href="#wood-13"><img src="../assets/wood-london.jpg" width="958" height="1280" alt="Key rack painted with Tower Bridge, the London Eye, a telephone box and a red bus" loading="lazy" decoding="async"></a>
+        <a class="tile" href="#wood-14"><img src="../assets/wood-mosaic.jpg" width="1280" height="960" alt="Framed panel of dark wood blocks set as a mosaic, with a few gold-leaf blocks" loading="lazy" decoding="async"></a>
+        <a class="tile" href="#wood-15"><img src="../assets/wood-stone-row.jpg" width="958" height="1280" alt="Row of grey stone-textured houses on a painted base, used as a key rack" loading="lazy" decoding="async"></a>
+      </div>
+      <div class="lb" id="wood-1"><a class="lb-back" href="#wood-grid"><figure><img src="../assets/wood-house-board.jpg" alt="House-shaped wall key rack with a painted miniature village, a sun disc and a cut-out tree" loading="lazy" decoding="async"><figcaption><b>Wall key hooks</b>Miniature painted village, sun disc, cut-out tree, brass hooks</figcaption></figure></a><a class="lb-x" href="#wood-grid">Close</a></div>
+      <div class="lb" id="wood-2"><a class="lb-back" href="#wood-grid"><figure><img src="../assets/wood-hamsa.jpg" alt="Dark stained key rack with a carved hamsa hand and three painted houses as hooks" loading="lazy" decoding="async"><figcaption><b>Key rack with hamsa</b>Carved hamsa and three painted houses as hooks, on a dark stained board</figcaption></figure></a><a class="lb-x" href="#wood-grid">Close</a></div>
+      <div class="lb" id="wood-3"><a class="lb-back" href="#wood-grid"><figure><img src="../assets/wood-village.jpg" alt="Village key rack with a lighthouse, windmill, row houses and bunting" loading="lazy" decoding="async"><figcaption><b>Village key rack</b>Lighthouse, windmill, row houses and bunting, brass hooks</figcaption></figure></a><a class="lb-x" href="#wood-grid">Close</a></div>
+      <div class="lb" id="wood-4"><a class="lb-back" href="#wood-grid"><figure><img src="../assets/wood-lighthouse.jpg" alt="Red and white striped lighthouse with two small houses on a black board" loading="lazy" decoding="async"><figcaption><b>Lighthouse key rack</b>Striped lighthouse and two houses, shells along the base</figcaption></figure></a><a class="lb-x" href="#wood-grid">Close</a></div>
+      <div class="lb" id="wood-5"><a class="lb-back" href="#wood-grid"><figure><img src="../assets/wood-home-beach.jpg" alt="Row of painted beach houses on a board collaged with a compass, a bottle and postcard text" loading="lazy" decoding="async"><figcaption><b>Home board</b>Beach houses on a collaged board, compass, bottle and postcard text</figcaption></figure></a><a class="lb-x" href="#wood-grid">Close</a></div>
+      <div class="lb" id="wood-6"><a class="lb-back" href="#wood-grid"><figure><img src="../assets/wood-birdhouses.jpg" alt="Whitewashed board with four painted birdhouses and script lettering" loading="lazy" decoding="async"><figcaption><b>Birdhouse board</b>Four painted birdhouses and script lettering, hooks below</figcaption></figure></a><a class="lb-x" href="#wood-grid">Close</a></div>
+      <div class="lb" id="wood-7"><a class="lb-back" href="#wood-grid"><figure><img src="../assets/wood-bookends.jpg" alt="Pair of painted wood bookends, a lighthouse and coastal houses on planked bases" loading="lazy" decoding="async"><figcaption><b>Bookends</b>Lighthouse and coastal houses on planked bases, rope fences</figcaption></figure></a><a class="lb-x" href="#wood-grid">Close</a></div>
+      <div class="lb" id="wood-8"><a class="lb-back" href="#wood-grid"><figure><img src="../assets/wood-home-shelf.jpg" alt="Board with a row of painted houses on a shelf and HOME lettering above" loading="lazy" decoding="async"><figcaption><b>Home key rack</b>Row of painted houses on a shelf, HOME lettering above</figcaption></figure></a><a class="lb-x" href="#wood-grid">Close</a></div>
+      <div class="lb" id="wood-9"><a class="lb-back" href="#wood-grid"><figure><img src="../assets/wood-dark-houses.jpg" alt="Two gabled houses in stained wood on a base, with hooks underneath" loading="lazy" decoding="async"><figcaption><b>Two gabled houses</b>Stained wood houses with a heart and a lamp, hooks underneath</figcaption></figure></a><a class="lb-x" href="#wood-grid">Close</a></div>
+      <div class="lb" id="wood-10"><a class="lb-back" href="#wood-grid"><figure><img src="../assets/wood-stepped-rack.jpg" alt="Small stained house on a stepped hook rack with brass hooks" loading="lazy" decoding="async"><figcaption><b>Stepped hook rack</b>Small house on a stepped rack, brass hooks</figcaption></figure></a><a class="lb-x" href="#wood-grid">Close</a></div>
+      <div class="lb" id="wood-11"><a class="lb-back" href="#wood-grid"><figure><img src="../assets/wood-sun-houses.jpg" alt="Row of green painted houses and a yellow sun disc on a planked backing, on a wood slice" loading="lazy" decoding="async"><figcaption><b>Houses and sun</b>Green houses and a sun disc on a planked backing, mounted on a wood slice</figcaption></figure></a><a class="lb-x" href="#wood-grid">Close</a></div>
+      <div class="lb" id="wood-12"><a class="lb-back" href="#wood-grid"><figure><img src="../assets/wood-blue-blocks.jpg" alt="Blue apartment blocks with a moon and hot-air balloon above and a red and white boat below" loading="lazy" decoding="async"><figcaption><b>Apartment blocks</b>Blue apartment blocks, moon, hot-air balloon and a boat below</figcaption></figure></a><a class="lb-x" href="#wood-grid">Close</a></div>
+      <div class="lb" id="wood-13"><a class="lb-back" href="#wood-grid"><figure><img src="../assets/wood-london.jpg" alt="Key rack painted with Tower Bridge, the London Eye, a telephone box and a red bus" loading="lazy" decoding="async"><figcaption><b>Key rack, London scene</b>Tower Bridge and the London Eye in painted wood, hooks along the base</figcaption></figure></a><a class="lb-x" href="#wood-grid">Close</a></div>
+      <div class="lb" id="wood-14"><a class="lb-back" href="#wood-grid"><figure><img src="../assets/wood-mosaic.jpg" alt="Framed panel of dark wood blocks set as a mosaic, with a few gold-leaf blocks" loading="lazy" decoding="async"><figcaption><b>Mosaic panel</b>Dark wood blocks in a mosaic, a few in gold leaf</figcaption></figure></a><a class="lb-x" href="#wood-grid">Close</a></div>
+      <div class="lb" id="wood-15"><a class="lb-back" href="#wood-grid"><figure><img src="../assets/wood-stone-row.jpg" alt="Row of grey stone-textured houses on a painted base, used as a key rack" loading="lazy" decoding="async"><figcaption><b>Key rack, stone row</b>Row houses in one grey finish, hooks underneath</figcaption></figure></a><a class="lb-x" href="#wood-grid">Close</a></div>
     </section>
 
     <section id="experience">
-      <div class="sec"><span class="num">05</span><h2>Experience</h2></div>
+      <div class="sec"><span class="num">04</span><h2>Experience</h2></div>
       <div class="job">
         <span class="when">09/2014 &ndash; Present</span>
         <h3>Owner and founder</h3>
@@ -218,7 +273,7 @@ footer a:hover{border-color:var(--ink);color:var(--ink)}
     </section>
 
     <section id="more">
-      <div class="sec"><span class="num">06</span><h2>Education, languages, volunteering</h2></div>
+      <div class="sec"><span class="num">05</span><h2>Education, languages, volunteering</h2></div>
       <div class="rows">
         <div class="row">
           <h3>Education</h3>
