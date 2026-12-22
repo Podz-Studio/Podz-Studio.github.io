@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abdulrahman Nagdy — Senior Visual Artist</title>
+<meta name="description" content="Abdulrahman Nagdy, senior visual artist in Alexandria, Egypt. Murals, graffiti, interior design and made-to-order decor in wood, metal, paint and resin.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="icon" href="../assets/logo.jpg">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Abdulrahman Nagdy — Senior Visual Artist">
+<meta property="og:description" content="Murals, graffiti, interior design and made-to-order decor. Alexandria, Egypt.">
+<meta property="og:url" content="https://podz-studio.github.io/cv/">
+<meta property="og:image" content="https://podz-studio.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --paper:#f6f4ef;--ink:#15140f;--muted:#5e594f;--rule:#d6d1c5;--soft:#efece4;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:ui-sans-serif,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:auto}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+
+/* header */
+.top{border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
+.kicker{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.top a{font-size:13px;text-decoration:none;border-bottom:1px solid var(--rule);padding-bottom:1px}
+.top a:hover{border-color:var(--ink)}
+
+/* hero */
+.hero{padding:56px 0 44px}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(38px,9vw,76px);line-height:.98;letter-spacing:-.02em}
+.hero .ar{font-size:clamp(17px,4vw,22px);color:var(--muted);margin-top:14px;line-height:1.7;text-align:left}
+.hero .role{font-size:12px;letter-spacing:.22em;text-transform:uppercase;margin-top:26px;color:var(--ink)}
+.hero .lede{font-size:clamp(17px,2.4vw,21px);line-height:1.5;color:var(--muted);max-width:46ch;margin-top:14px}
+.contacts{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:32px}
+.contacts a{font-size:14px;text-decoration:none;border-bottom:1.5px solid var(--ink);padding-bottom:2px}
+.contacts a:hover{opacity:.6}
+.contacts .lbl{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);border:0;margin-bottom:5px}
+
+/* sections */
+section{padding:40px 0;border-top:1px solid var(--rule)}
+.sec{display:flex;gap:14px;align-items:baseline;margin-bottom:24px}
+.sec .num{font-size:11px;letter-spacing:.18em;color:var(--muted);font-variant-numeric:tabular-nums}
+.sec h2{font-family:var(--serif);font-weight:400;font-size:clamp(22px,4.4vw,30px);letter-spacing:-.01em;line-height:1.1}
+.prose{font-size:clamp(16px,2.2vw,18px);line-height:1.65;max-width:64ch}
+.prose p+p{margin-top:14px}
+
+/* skills */
+.skills{display:grid;gap:28px}
+.skill h3{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;font-weight:600}
+.skill ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.skill li{font-size:14px;line-height:1.2;border:1px solid var(--rule);border-radius:999px;padding:8px 14px;background:#fff}
+
+/* gallery */
+.gallery{columns:1;column-gap:18px}
+figure{break-inside:avoid;margin-bottom:18px}
+figure img{background:var(--soft);border-radius:2px}
+figcaption{font-size:13px;color:var(--muted);margin-top:9px;line-height:1.45}
+figcaption b{display:block;color:var(--ink);font-weight:600;font-size:14px}
+
+/* experience */
+.job{display:grid;gap:6px;padding:22px 0}
+.job+.job{border-top:1px solid var(--rule)}
+.job .when{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.job h3{font-family:var(--serif);font-weight:400;font-size:clamp(19px,3.6vw,24px);line-height:1.2}
+.job .org{font-size:14px;color:var(--muted);margin-top:2px}
+.job p{font-size:15.5px;line-height:1.6;max-width:64ch;margin-top:8px}
+
+/* compact rows */
+.rows{display:grid;gap:26px}
+.row h3{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;font-weight:600}
+.row ul{list-style:none}
+.row li{font-size:15px;line-height:1.5;padding:7px 0;border-bottom:1px solid var(--soft);display:flex;justify-content:space-between;gap:14px}
+.row li:last-child{border-bottom:0}
+.row li span{color:var(--muted);font-size:13px;white-space:nowrap}
+.row p{font-size:15px;line-height:1.5;margin-top:8px}
+
+/* footer */
+footer{border-top:1px solid var(--rule);padding:34px 0 48px;color:var(--muted);font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between}
+footer a{text-decoration:none;border-bottom:1px solid var(--rule)}
+footer a:hover{border-color:var(--ink);color:var(--ink)}
+
+@media(min-width:640px){
+  .hero{padding:76px 0 56px}
+  section{padding:56px 0}
+  .gallery{columns:2}
+  .skills{grid-template-columns:repeat(3,1fr);gap:34px}
+  .rows{grid-template-columns:repeat(3,1fr);gap:34px}
+  .job{grid-template-columns:170px 1fr;gap:6px 26px;align-items:baseline}
+  .job .when{grid-row:1/span 3}
+  .job h3,.job .org,.job p{grid-column:2}
+  .job p{margin-top:6px}
+}
+@media(min-width:980px){
+  .gallery{columns:3}
+  .hero .lede{max-width:52ch}
+}
+@media print{
+  body{background:#fff}
+  .top{display:none}
+  section{page-break-inside:avoid;padding:22px 0}
+  .gallery{columns:2}
+  a{text-decoration:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <span class="kicker">Portfolio</span>
+  <span class="kicker">Alexandria, Egypt</span>
+</div></header>
+
+<main>
+  <div class="wrap">
+
+    <section class="hero" style="border-top:0">
+      <h1>Abdulrahman Nagdy</h1>
+      <p class="ar" lang="ar" dir="rtl">عبدالرحمن محمد نجدي بغدادي</p>
+      <p class="role">Senior Visual Artist</p>
+      <p class="lede">Ten years of murals, interiors and made-to-order decor &mdash; I design the piece, cost it, build it and finish it myself, from the first sketch to the last coat.</p>
+      <div class="contacts">
+        <a href="mailto:bodauwk2007@gmail.com"><span class="lbl">Email</span>bodauwk2007@gmail.com</a>
+        <a href="tel:+201201976871"><span class="lbl">Phone</span>+20 120 197 6871</a>
+        <a href="https://www.linkedin.com/in/bo-da-447697159" target="_blank" rel="noopener"><span class="lbl">LinkedIn</span>in/bo-da-447697159</a>
+      </div>
+    </section>
+
+    <section id="profile">
+      <div class="sec"><span class="num">01</span><h2>Profile</h2></div>
+      <div class="prose">
+        <p>Visual artist based in Alexandria, Egypt, with more than ten years in the artistic field, interior design and colour concepts. I design, manufacture and finish decor pieces in wood, metals, paints, resin epoxy, fabrics and building materials, and I paint graffiti and murals for shops, schools, offices and resorts.</p>
+        <p>I run my own studio, Cuba Art Gallery, where I plan each project, control the costs, wages and materials, supervise the crew, and finish the decoration work with my own hands.</p>
+      </div>
+    </section>
+
+    <section id="what">
+      <div class="sec"><span class="num">02</span><h2>What I do</h2></div>
+      <div class="skills">
+        <div class="skill">
+          <h3>Artistic</h3>
+          <ul>
+            <li>Freehand drawing and painting</li><li>Graffiti and murals</li><li>Calligraphy</li><li>Airbrush</li><li>UV painting</li><li>Colour mixing</li>
+          </ul>
+        </div>
+        <div class="skill">
+          <h3>Fabrication and finishing</h3>
+          <ul>
+            <li>Decor piece design and making</li><li>Wood</li><li>Metals</li><li>Paints</li><li>Resin epoxy</li><li>Fabrics</li><li>Building materials</li><li>Interior design</li>
+          </ul>
+        </div>
+        <div class="skill">
+          <h3>Working style</h3>
+          <ul>
+            <li>Leading crews</li><li>Costing materials and labour</li><li>Client communication</li><li>Problem solving</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="sec"><span class="num">03</span><h2>Selected work</h2></div>
+      <div class="gallery">
+        <figure><img src="../assets/facade.jpg" alt="Hotel facade covered with full-height hand-painted murals" loading="lazy" decoding="async"><figcaption><b>The Kaktus Somabay</b>Hotel facade, hand-painted</figcaption></figure>
+        <figure><img src="../assets/nola.jpg" alt="Hand-painted mural inside Nola Cupcakes" loading="lazy" decoding="async"><figcaption><b>Nola Cupcakes</b>Retail mural</figcaption></figure>
+        <figure><img src="../assets/harvest.jpg" alt="Multi-storey school mural at night with a rainbow flowing from a book" loading="lazy" decoding="async"><figcaption><b>Harvest International School</b>Multi-storey mural</figcaption></figure>
+        <figure><img src="../assets/platinum.jpg" alt="Brand walls and signage inside the Platinum Education UK office" loading="lazy" decoding="async"><figcaption><b>Platinum Education UK</b>Brand walls and signage</figcaption></figure>
+        <figure><img src="../assets/space.jpg" alt="Themed mural for Space Kids with a painted play scene" loading="lazy" decoding="async"><figcaption><b>Space Kids</b>Themed interior mural</figcaption></figure>
+        <figure><img src="../assets/sculpture.jpg" alt="Painted fiberglass sculpture in front of a mural-covered building" loading="lazy" decoding="async"><figcaption><b>Fiberglass sculpture</b>Designed, made and finished</figcaption></figure>
+        <figure><img src="../assets/cat.jpg" alt="Large-scale cat painted across a wall" loading="lazy" decoding="async"><figcaption><b>Cat mural</b>Large-scale wall painting</figcaption></figure>
+        <figure><img src="../assets/greek.jpg" alt="Courtyard wall painted with a large colourful mural" loading="lazy" decoding="async"><figcaption><b>The Greek Campus</b>Courtyard mural</figcaption></figure>
+        <figure><img src="../assets/retro.jpg" alt="Gaming-themed graffiti wall in red, black and white" loading="lazy" decoding="async"><figcaption><b>Retro PlayStation Café</b>Gaming-themed graffiti</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="sec"><span class="num">04</span><h2>Experience</h2></div>
+      <div class="job">
+        <span class="when">09/2014 &ndash; Present</span>
+        <h3>Owner and founder</h3>
+        <div class="org">Cuba Art Gallery &middot; Alexandria, Egypt</div>
+        <p>A decor company doing interior design, decor pieces, paints, wooden works, graffiti and murals. I design and plan whole projects, control costs, wages and materials, supervise the team and handymen, finish every decoration item, and deal with clients directly.</p>
+      </div>
+      <div class="job">
+        <span class="when">09/2010 &ndash; 09/2014</span>
+        <h3>Graffiti artist and muralist</h3>
+        <div class="org">Self-employed &middot; Alexandria, Egypt</div>
+        <p>Designed and sketched graffiti and murals with clients, matched each design to the project&rsquo;s design, colours and logo, applied murals on different textures and materials, and held quality on indoor and outdoor work.</p>
+      </div>
+    </section>
+
+    <section id="more">
+      <div class="sec"><span class="num">05</span><h2>Education, languages, volunteering</h2></div>
+      <div class="rows">
+        <div class="row">
+          <h3>Education</h3>
+          <ul><li>Bachelor of Accounting<span>09/2010 &ndash; 09/2014</span></li></ul>
+          <p>Alexandria University</p>
+        </div>
+        <div class="row">
+          <h3>Languages</h3>
+          <ul>
+            <li>Arabic<span>Native</span></li>
+            <li>English<span>Professional working</span></li>
+          </ul>
+        </div>
+        <div class="row">
+          <h3>Volunteering</h3>
+          <ul>
+            <li>Resala<span>04/2014 &ndash; 01/2015</span></li>
+            <li>Life Makers<span>01/2016 &ndash; 12/2016</span></li>
+            <li>Qadam El Kheir<span>01/2011 &ndash; Present</span></li>
+          </ul>
+          <p>Food and clothes for poorer areas and renewing old houses at Resala; orphans&rsquo; day events with Life Makers.</p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer><div class="wrap">
+  <span>Abdulrahman Nagdy &middot; Alexandria, Egypt</span>
+  <span><a href="mailto:bodauwk2007@gmail.com">bodauwk2007@gmail.com</a> &middot; <a href="tel:+201201976871">+20 120 197 6871</a></span>
+</div></footer>
+
+</body>
+</html>
