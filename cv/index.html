@@ -40,6 +40,9 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .hero .ar{font-size:clamp(17px,4vw,22px);color:var(--muted);margin-top:14px;line-height:1.7;text-align:left}
 .hero .role{font-size:12px;letter-spacing:.22em;text-transform:uppercase;margin-top:26px;color:var(--ink)}
 .hero .lede{font-size:clamp(17px,2.4vw,21px);line-height:1.5;color:var(--muted);max-width:46ch;margin-top:14px}
+.hero-grid{display:grid;gap:22px}
+.hero-photo{max-width:152px}
+.hero-photo img{display:block;width:100%;height:auto;border-radius:2px;background:#e9e6e0}
 .contacts{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:32px}
 .contacts a{font-size:14px;text-decoration:none;border-bottom:1.5px solid var(--ink);padding-bottom:2px}
 .contacts a:hover{opacity:.6}
@@ -80,6 +83,19 @@ figure img{background:var(--soft);border-radius:2px}
 figcaption{font-size:13px;color:var(--muted);margin-top:9px;line-height:1.45}
 figcaption b{display:block;color:var(--ink);font-weight:600;font-size:14px}
 
+/* articles */
+.press{display:grid;gap:26px;margin-top:4px}
+.press figure{margin:0}
+.press a{display:block;background:var(--soft);border-radius:2px;border:1px solid var(--rule)}
+.press img{border-radius:2px}
+.arpub{font-size:clamp(17px,2.6vw,20px);line-height:1.6;font-weight:600;text-align:right;font-family:"Geeza Pro","Noto Naskh Arabic","Times New Roman",serif}
+.ardek{font-size:14px;line-height:1.7;color:var(--muted);margin-top:7px;text-align:right}
+.publine{font-size:13px;line-height:1.5;color:var(--muted);margin-top:8px}
+.outlet{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);margin-bottom:7px}
+@media(min-width:760px){
+  .press{grid-template-columns:1.2fr .8fr;gap:30px;align-items:start}
+}
+
 /* experience */
 .job{display:grid;gap:6px;padding:22px 0}
 .job+.job{border-top:1px solid var(--rule)}
@@ -103,6 +119,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-betw
 footer a{text-decoration:none;border-bottom:1px solid var(--rule)}
 footer a:hover{border-color:var(--ink);color:var(--ink)}
 
+@media(min-width:700px){
+  .hero-grid{grid-template-columns:1fr 236px;align-items:end;gap:44px}
+  .hero-photo{order:2;max-width:none}
+}
 @media(min-width:640px){
   .hero{padding:76px 0 56px}
   section{padding:56px 0}
@@ -121,6 +141,7 @@ footer a:hover{border-color:var(--ink);color:var(--ink)}
   .hero .lede{max-width:52ch}
 }
 @media print{
+  .hero-photo{max-width:130px}
   body{background:#fff}
   .top{display:none}
   section{page-break-inside:avoid;padding:22px 0}
@@ -141,6 +162,11 @@ footer a:hover{border-color:var(--ink);color:var(--ink)}
   <div class="wrap">
 
     <section class="hero" style="border-top:0">
+      <div class="hero-grid">
+      <div class="hero-photo">
+        <img src="../assets/portrait.jpg" width="760" height="760" alt="Abdulrahman Nagdy in front of one of his murals, arms crossed, in paint-marked clothes">
+      </div>
+      <div class="hero-text">
       <h1>Abdulrahman Nagdy</h1>
       <p class="ar" lang="ar" dir="rtl">عبدالرحمن محمد نجدي بغدادي</p>
       <p class="role">Senior Visual Artist</p>
@@ -148,6 +174,8 @@ footer a:hover{border-color:var(--ink);color:var(--ink)}
       <div class="contacts">
         <a href="mailto:bodauwk2007@gmail.com"><span class="lbl">Email</span>bodauwk2007@gmail.com</a>
         <a href="tel:+201201976871"><span class="lbl">Phone</span>+20 120 197 6871</a>
+      </div>
+      </div>
       </div>
     </section>
 
@@ -256,8 +284,32 @@ footer a:hover{border-color:var(--ink);color:var(--ink)}
       <div class="lb" id="wood-15"><a class="lb-back" href="#wood-grid"><figure><img src="../assets/wood-stone-row.jpg" alt="Row of grey stone-textured houses on a painted base, used as a key rack" loading="lazy" decoding="async"><figcaption><b>Key rack, stone row</b>Row houses in one grey finish, hooks underneath</figcaption></figure></a><a class="lb-x" href="#wood-grid">Close</a></div>
     </section>
 
+    <section id="articles">
+      <div class="sec"><span class="num">04</span><h2>Articles</h2></div>
+      <p class="note">Press features, in the name he is known by publicly: Boda.</p>
+      <div class="press">
+        <figure>
+          <a href="#press-1" aria-label="Open the newspaper page full size"><img src="../assets/press-newspaper.jpg" width="800" height="448" alt="Newspaper page in Arabic with a photograph of Abdulrahman Nagdy standing in front of his painted walls" loading="lazy" decoding="async"></a>
+          <figcaption>
+            <p class="arpub" lang="ar" dir="rtl">&laquo;خربشة على الحيطان&raquo;.. &laquo;بودا&raquo; يرسم البهجة على شوارع الإسكندرية</p>
+            <p class="ardek" lang="ar" dir="rtl">الجرافيتي: المشاركة في المعارض الفنية صعبة.. والحكم لـ&laquo;الناس العاديين&raquo;</p>
+            <p class="publine">Newspaper feature on his graffiti and the murals he paints in Alexandria, with a photograph of him in front of his walls.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <a href="#press-2" aria-label="Open the magazine card full size"><img src="../assets/press-co-magazine.jpg" width="1070" height="1070" alt="CO Magazine Egypt feature card with a portrait of Abdulrahman Nagdy" loading="lazy" decoding="async"></a>
+          <figcaption>
+            <p class="outlet">CO Magazine Egypt</p>
+            <p class="publine">Feature card from the magazine&rsquo;s page.</p>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="lb" id="press-1"><a class="lb-back" href="#articles"><figure><img src="../assets/press-newspaper.jpg" alt="Newspaper page in Arabic about Abdulrahman Nagdy"><figcaption><b>&laquo;خربشة على الحيطان&raquo;.. &laquo;بودا&raquo; يرسم البهجة على شوارع الإسكندرية</b>Newspaper feature, publication and date not marked on the page</figcaption></figure></a><a class="lb-x" href="#articles">Close</a></div>
+      <div class="lb" id="press-2"><a class="lb-back" href="#articles"><figure><img src="../assets/press-co-magazine.jpg" alt="CO Magazine Egypt feature card with a portrait of Abdulrahman Nagdy"><figcaption><b>CO Magazine Egypt</b>Feature card</figcaption></figure></a><a class="lb-x" href="#articles">Close</a></div>
+    </section>
+
     <section id="experience">
-      <div class="sec"><span class="num">04</span><h2>Experience</h2></div>
+      <div class="sec"><span class="num">05</span><h2>Experience</h2></div>
       <div class="job">
         <span class="when">09/2014 &ndash; Present</span>
         <h3>Owner and founder</h3>
